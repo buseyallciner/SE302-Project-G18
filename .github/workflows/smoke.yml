@@ -1,0 +1,27 @@
+name: Chromium smoke
+on: [push, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run smoke:chromium
+        env:
+          BASE_URL: ${{ secrets.BASE_URL }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chromium-smoke-report
+          path: playwright-report/
+          if-no-files-found: warn
