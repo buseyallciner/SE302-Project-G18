@@ -1,17 +1,17 @@
-# Defect investigation
+# Defect report
 
 | Field | Details |
 | --- | --- |
-| Bug ID and concise title | |
-| Linked Test ID | |
-| Feature and environment (OS, browser/version) | |
-| Preconditions and fictional data | |
-| Numbered reproduction steps | |
-| Expected result and basis | |
+| Bug ID and title | |
+| Test ID and feature | |
+| OS and browser version | |
+| Preconditions and test data | |
+| Steps to reproduce | |
+| Expected result and source | |
 | Actual result | |
-| Reproducibility and browser differences | |
-| Severity and rationale | |
+| Repeatability and browser differences | |
+| Severity and reason | |
 | Screenshot or trace link | |
-| Classification and investigation notes | |
+| Cause, if known | |
 
-Check for automation faults, changing demo data and network or access blockers before reporting a product defect.
+Check the test code, demo data and site access before reporting a product defect.

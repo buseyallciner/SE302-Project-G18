@@ -3,26 +3,23 @@
 | Field | Details |
 | --- | --- |
 | Test ID and title | |
-| Feature and objective | |
 | Author | |
-| Category and smoke inclusion | |
+| Feature and objective | |
+| Category and smoke status | |
 | Preconditions | |
-| Test data | |
-| Equivalence class and boundary rationale | |
-| Expected result | |
-| Basis (displayed rule, documentation or stated assumption) | |
-| Automated (yes/no) and spec link | |
+| Fictional test data | |
+| Input class and boundary reasoning, if relevant | |
+| Basis for expectations (rule, source or assumption) | |
+| Automated? Link the spec if yes | |
 
-## Steps
-
-| Step | Action | Observable expected result |
+| Step | Action | Expected result |
 | --- | --- | --- |
-| | | |
+| 1 | | |
 
-## Execution
+## Results
 
-Record manual and automated runs separately. Use Pass, Fail, Blocked or Not run. Link evidence for every failure or blocker.
+Use separate rows for manual and automated runs. Choose Pass, Fail, Blocked or Not run. Link evidence for failures and blockers.
 
-| Date | Mode | Browser/version | Actual result | Status | Evidence and bug/blocker ID |
+| Date | Run type | Browser/version | Actual result | Status | Evidence and issue ID |
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |

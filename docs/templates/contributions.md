@@ -1,7 +1,10 @@
 # Individual contributions
 
-Record completed work only. Link supporting commits or pull requests. For paired work, identify both members and explain each person's role. Keep student IDs out of the public repository.
+Use one row per member. Record completed work only. For pair work, name both people and describe each role. Keep student IDs private.
 
-| Member and GitHub handle | Design and case IDs | Code | Other work | Pair and roles | Evidence |
+| Member and GitHub username | Design and test IDs | Code | Other work | Pair roles | Commit or PR links |
 | --- | --- | --- | --- | --- | --- |
+| | | | | | |
+| | | | | | |
+| | | | | | |
 | | | | | | |

@@ -6,7 +6,7 @@ if (existsSync('.env')) loadEnvFile('.env')
 
 export default defineConfig({
   testDir: './tests',
-  forbidOnly: !!process.env.CI,
+  forbidOnly: Boolean(process.env.CI),
   reporter: [['list'], ['html', { open: 'never' }]],
   use: {
     baseURL: process.env.BASE_URL || undefined,

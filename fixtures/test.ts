@@ -3,7 +3,9 @@ import { ExpressView } from '../pages/ExpressView'
 
 export const test = base.extend<{ expressView: ExpressView }>({
   expressView: async ({ page, baseURL }, use) => {
-    if (!baseURL) throw new Error('Set BASE_URL to the official G18 entry link.')
+    if (!baseURL) {
+      throw new Error('Set BASE_URL in .env or GitHub Actions.')
+    }
     await use(new ExpressView(page))
   },
 })
